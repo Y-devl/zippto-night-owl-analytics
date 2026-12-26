@@ -199,8 +199,8 @@ The business should prioritize profitable growth, operational efficiency and evi
 
 ---
 
-**Live Dashboard:** https://zippto-night-owl-analytics-y.streamlit.app/
+## Project Links
 
-**GitHub Repository:** https://github.com/Y-devl/zippto-night-owl-analytics
-
-**Independent portfolio analytics project. Not affiliated with Zepto.**
+- [Live Streamlit Dashboard](https://zippto-night-owl-analytics-y.streamlit.app/)
+- [GitHub Repository](https://github.com/Y-devl/zippto-night-owl-analytics)
+- [CFO Business Report PDF](https://github.com/Y-devl/zippto-night-owl-analytics/blob/main/reports/CFO_Business_Report.pdf)
