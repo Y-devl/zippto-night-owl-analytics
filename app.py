@@ -345,7 +345,7 @@ k3.metric(
 )
 
 k4.metric(
-    "Contribution Margin",
+    "Total Contribution",
     f"₹{total_contribution / 100000:.2f} L"
 )
 
